@@ -1,0 +1,5 @@
+/* An empty field has no character to select, so its caret is the highlight. */
+html[data-vimmotions-normal] :is(input, textarea, [contenteditable]) {
+  caret-shape: block !important;
+  caret-animation: manual !important;
+}

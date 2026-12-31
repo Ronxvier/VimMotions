@@ -1,13 +1,12 @@
 {
   "manifest_version": 3,
   "name": "Vim Motions for Chrome",
-  "version": "1.022",
+  "version": "2.0.0",
   "description": "Vim-style keybindings for efficient text navigation and editing in browser inputs.",
   "content_scripts": [
     {
-      "js": ["content.js",
-      "handlers/textbox.js",
-      "handlers/contenteditable.js"],
+      "js": ["keys.js", "press.js", "commands.js", "content.js"],
+      "css": ["content.css"],
       "matches": [
         "<all_urls>"
       ]
@@ -19,7 +18,10 @@
   "48": "vimicon.png",
   "128": "vimicon.png"
   },
+  "permissions": ["storage"],
   "action": {
-    "default_icon" : "vimicon.png"}
+    "default_icon": "vimicon.png",
+    "default_popup": "popup.html"
+  }
   }
 
